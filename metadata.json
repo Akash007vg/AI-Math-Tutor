@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Socratic Math Tutor",
+  "description": "An AI-powered math tutor that uses the Socratic method. Upload a photo of a math problem, and the AI will guide you through the solution step-by-step, explaining concepts along the way, without just giving the answer.",
+  "requestFramePermissions": []
+}
